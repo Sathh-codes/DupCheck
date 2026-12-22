@@ -260,5 +260,6 @@ The benchmark results demonstrate that Bloom Filter can significantly reduce mem
 
 The project provides a practical understanding of probabilistic data structures and their applications in digital payment systems.
 
----
+--- DEPLOYED URL frontend: https://payguard-frontend-rh1c.onrender.com
+  backend: https://dupcheck-md0n.onrender.com
 
